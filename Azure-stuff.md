@@ -1,0 +1,2 @@
+Stuff to know when learning Azure!
+![](https://azurecomcdn.azureedge.net/cvt-cc1f079236b0ae0885b2f6f139c990e197f49b30c93cd7ab576f5db52fa43b8b/images/page/services/data-factory/architectures/modernize.png)
